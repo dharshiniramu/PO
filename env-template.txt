@@ -1,0 +1,18 @@
+# Copy this file to .env and fill in your AWS credentials
+
+# MongoDB Configuration
+MONGODB_URI=mongodb://localhost:27017
+DATABASE_NAME=po_database
+COLLECTION_NAME=po_details
+
+# AWS S3 Configuration
+AWS_REGION=us-east-1
+AWS_ACCESS_KEY_ID=paste_your_access_key_id_here
+AWS_SECRET_ACCESS_KEY=paste_your_secret_access_key_here
+AWS_S3_BUCKET_NAME=vista-intern-work-space
+
+# Server Configuration
+PORT=3001
+
+
+
